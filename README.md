@@ -5,3 +5,7 @@
 ## Build
 
 Run `build.ps1` from this folder in Windows PowerShell. It compiles `pc_fish_macro.exe` here using the .NET Framework C# compiler included with Windows.
+
+Open the Breed menu to auto breed and leave it like that.
+
+If you like this macro leave a star or if you want to make it better write me a suggestion!
